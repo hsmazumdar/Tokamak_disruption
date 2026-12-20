@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv*/
+disruption_env*/
+*.pkl
+*.npz
+*.nc
+*.h5
+*.parquet
+data/
+# Never commit manuscripts or submission drafts
+*.docx
+*.doc
+*.pdf
+*Manuscript*
+*manuscript*
+*cover_letter*
+*submission*
+.DS_Store
+Thumbs.db

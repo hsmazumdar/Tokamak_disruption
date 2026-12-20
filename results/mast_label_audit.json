@@ -1,0 +1,431 @@
+{
+  "raw_dir_count": 6227,
+  "raw_dir_sample": [
+    "11767.nc",
+    "11771.nc",
+    "11772.nc",
+    "11773.nc",
+    "11776.nc",
+    "11777.nc",
+    "11779.nc",
+    "11790.nc",
+    "11794.nc",
+    "11796.nc"
+  ],
+  "raw_dir_extensions": {
+    ".nc": 6227
+  },
+  "disrupt_times_tight_build_report.json": {
+    "generated_ist": "2026-09-13 08:01:41 IST",
+    "rule": "G1-A: y from li3; t_disrupt=t_ip_80 else plasma_end_time; never li3 as clock",
+    "n_tight": 5773,
+    "n_y1": 2855,
+    "n_y0": 2918,
+    "missing_csv": 0,
+    "y1_t_disrupt_source": {
+      "t_ip_80": 2576,
+      "plasma_end_time": 279,
+      "missing": 0
+    },
+    "y1_coverage_t_ip_80": 0.902276707530648,
+    "y1_coverage_any_t_disrupt": 1.0,
+    "shift_t_disrupt_minus_li3_y1": {
+      "n": 2842,
+      "median_s": 0.314,
+      "mean_s": 0.3140005411713582,
+      "p10_s": 0.15000000010000003,
+      "p90_s": 0.4761597109000001,
+      "frac_after_li3": 0.9947220267417312
+    },
+    "out": "D:\\PaperSubmissions2026\\IPR_Fusion\\IPR_Fusion_Paper\\NewWorkMay2026\\data\\mast\\processed\\disrupt_times_tight.csv",
+    "catalog_out": "D:\\PaperSubmissions2026\\IPR_Fusion\\IPR_Fusion_Paper\\NewWorkMay2026\\data\\mast\\processed\\catalog_meta_6124_g1.csv"
+  },
+  "label_channel_audit_summary.json": {
+    "n_shotlist": 6124,
+    "n_used_6081": 6081,
+    "n_skipped": 43,
+    "catalog_filtered_n": 11283,
+    "catalog_disrupted": 3047,
+    "catalog_non": 8236,
+    "borderline_0.12_0.18": 135,
+    "borderline_0.10_0.20": 209,
+    "text_disrupt_any": 1276,
+    "mean_coverage_6124": {
+      "ip": 0.8445030481166993,
+      "n_e": 0.6742178314826912,
+      "q95": 0.5609770302634444,
+      "beta_n": 0.5609212388417156,
+      "li": 0.5609770302634444,
+      "kappa": 0.5609770302634444,
+      "greenwald_fraction": 0.5221023840627042,
+      "dip_dt": 0.8445030481166993,
+      "wmhd": 0.5609770302634444,
+      "p_nbi": 0.7270098519486176,
+      "sxr": 0.720115120836055,
+      "d_alpha": 0.7288743740474636
+    },
+    "allnan_counts_6124": {
+      "ip": 21,
+      "n_e": 494,
+      "q95": 28,
+      "beta_n": 29,
+      "li": 28,
+      "kappa": 28,
+      "greenwald_fraction": 494,
+      "dip_dt": 21,
+      "wmhd": 28,
+      "p_nbi": 539,
+      "sxr": 88,
+      "d_alpha": 30
+    },
+    "allnan_counts_used": {
+      "ip": 0,
+      "n_e": 460,
+      "q95": 0,
+      "beta_n": 1,
+      "li": 0,
+      "kappa": 0,
+      "greenwald_fraction": 460,
+      "dip_dt": 0,
+      "wmhd": 0,
+      "p_nbi": 533,
+      "sxr": 81,
+      "d_alpha": 24
+    },
+    "n_channels_gt0_used": {
+      "8": 18,
+      "9": 163,
+      "10": 300,
+      "11": 398,
+      "12": 5202
+    },
+    "keep_ge_k": {
+      "12": 5202,
+      "11": 5600,
+      "10": 5900,
+      "9": 6063,
+      "8": 6081
+    },
+    "inverted_used": 221
+  },
+  "windows_50ms_tight_g1_build_report.json": {
+    "generated_ist": "2026-09-13 08:02:55 IST",
+    "build_seconds": 49.78535349998856,
+    "features_source": "D:\\PaperSubmissions2026\\IPR_Fusion\\IPR_Fusion_Paper\\NewWorkMay2026\\data\\mast\\processed\\features_6124_tight.npz",
+    "catalog_meta": "D:\\PaperSubmissions2026\\IPR_Fusion\\IPR_Fusion_Paper\\NewWorkMay2026\\data\\mast\\processed\\catalog_meta_6124.csv",
+    "out": "data\\mast\\processed\\windows_50ms_tight_g1.npz",
+    "norm_out": "data\\mast\\processed\\norm_stats_mast_windows_50ms_tight_g1.json",
+    "label_scheme": "horizon_positives_H50ms: disrupt windows with t_end in (t_disrupt-H, t_disrupt) positive; earlier disrupt + all non-disrupt negative; t_disrupt=t_disrupt via data\\mast\\processed\\disrupt_times_tight.csv; strictly causal (t_end < t_disrupt).",
+    "t_disrupt_field": "t_disrupt",
+    "disrupt_times": "data\\mast\\processed\\disrupt_times_tight.csv",
+    "label_rule_shot": "equi_max_li3_time < 0.15; exclude uncertain band [0.12, 0.18) from dataset",
+    "window_ms": 50.0,
+    "horizon_ms": 50.0,
+    "stride_ms": 10.0,
+    "max_windows_per_shot": 30,
+    "min_t_end": -0.05,
+    "min_channels_gt0": 10,
+    "n_shots_requested": 5773,
+    "n_shots_used": 5770,
+    "n_disrupt_shots_used": 2852,
+    "n_nondisrupt_shots_used": 2918,
+    "n_windows_total": 169301,
+    "n_pos_total": 15108,
+    "n_neg_total": 154193,
+    "pos_frac": 0.0892375118871123,
+    "splits": {
+      "train": {
+        "n_windows": 118458,
+        "n_pos": 10521,
+        "n_neg": 107937,
+        "n_shots": 4038
+      },
+      "val": {
+        "n_windows": 25454,
+        "n_pos": 2291,
+        "n_neg": 23163,
+        "n_shots": 866
+      },
+      "test": {
+        "n_windows": 25389,
+        "n_pos": 2296,
+        "n_neg": 23093,
+        "n_shots": 866
+      }
+    },
+    "skip_reason_counts": {
+      "no_eligible_windows": 3
+    },
+    "n_skipped_shots": 3,
+    "disclaimer": "Open MAST only; proxy labels; NOT Aditya."
+  },
+  "csv_count": 6227,
+  "csv_columns": [
+    "idx",
+    "a_minor",
+    "beta_n",
+    "beta_p",
+    "beta_t",
+    "bphi_rmag",
+    "bvac_rmag",
+    "d_alpha",
+    "dip_dt",
+    "dipprog_dt",
+    "dn_dt",
+    "gas_inboard_total",
+    "gas_outboard_total",
+    "gas_total_injected",
+    "greenwald_fraction",
+    "ip",
+    "ip_prog",
+    "kappa",
+    "li",
+    "n_e",
+    "n_e_core",
+    "p_nbi",
+    "p_rad",
+    "q95",
+    "rmagx",
+    "rmagz",
+    "sxr",
+    "t_e_core",
+    "time_domain",
+    "tribot",
+    "tritop",
+    "v_loop_dynamic",
+    "v_loop_static",
+    "wmhd",
+    "shot",
+    "time"
+  ],
+  "csv_disruption_label_columns": [],
+  "npz_shots_total": 5770,
+  "npz_shots_by_split": {
+    "0": {
+      "test": 437,
+      "train": 2043,
+      "val": 438
+    },
+    "1": {
+      "test": 429,
+      "train": 1995,
+      "val": 428
+    }
+  },
+  "catalog_g1_rows": 6083,
+  "catalog_g1_columns": [
+    "shot_id",
+    "equi_max_li3_time",
+    "equi_max_li2_time",
+    "plasma_end_time",
+    "plasma_flat_top_end_time",
+    "plasma_time_avg_current",
+    "campaign",
+    "y_true",
+    "y_proxy",
+    "type_",
+    "shot_useful",
+    "shot_summary",
+    "t_disrupt",
+    "t_disrupt_source"
+  ],
+  "disrupt_times_tight_rows": 5773,
+  "cross_tabs_tight_5770": {
+    "npz_shot_y_vs_cat_y_true": {
+      "TP": 2839,
+      "TN": 2892,
+      "FP": 0,
+      "FN": 0,
+      "agreement_pct": 99.3241
+    },
+    "npz_shot_y_vs_cat_y_proxy": {
+      "TP": 2839,
+      "TN": 2892,
+      "FP": 0,
+      "FN": 0,
+      "agreement_pct": 99.3241
+    },
+    "npz_shot_y_vs_recomputed_li3_lt_0p15": {
+      "TP": 2839,
+      "TN": 2918,
+      "FP": 0,
+      "FN": 13,
+      "agreement_pct": 99.7747
+    },
+    "npz_shot_y_vs_t_disrupt_finite": {
+      "TP": 2852,
+      "TN": 2918,
+      "FP": 0,
+      "FN": 0,
+      "agreement_pct": 100.0
+    },
+    "cat_g1_all_6124_y_true_vs_y_proxy": {
+      "TP": 3047,
+      "TN": 3036,
+      "FP": 0,
+      "FN": 0,
+      "agreement_pct": 100.0
+    },
+    "finite_li3_5731_vs_shot_y": {
+      "TP": 2839,
+      "TN": 2892,
+      "FP": 0,
+      "FN": 0,
+      "agreement_pct": 100.0
+    }
+  },
+  "li3_band_check_tight_5770": {
+    "min_li3_y1": 0.005,
+    "max_li3_y1": 0.114999995,
+    "min_li3_y0": 0.185,
+    "max_li3_y0": 0.68,
+    "n_in_0p12_0p18": 0
+  },
+  "t_disrupt_match_check": {
+    "n_disruptive_shots": 2852,
+    "max_abs_diff_s": 0.0,
+    "n_diff_gt_1e-9": 0,
+    "t_disrupt_source_counts_disruptive": {
+      "t_ip_80": 2573,
+      "plasma_end_time": 279
+    },
+    "t_disrupt_source_counts_nondisruptive": {
+      "none_y0": 2918
+    }
+  },
+  "shot_summary_keyword_check": {
+    "n_with_summary": 5713,
+    "y1_with_disrupt_kw": 153,
+    "y0_with_disrupt_kw": 121,
+    "y1_total": 2852,
+    "y0_total": 2918,
+    "note": "shot_summary in FAIR-MAST metadata is often a session/run-level comment shared across many shots, not a per-shot disruption flag."
+  },
+  "physical_separation_check": {
+    "plasma_end_minus_li3_y1_median_s": 0.32979976,
+    "plasma_end_minus_li3_y0_median_s": 0.012200000000000016,
+    "plasma_end_minus_tip80_y1_median_ms": 3.599999999999992,
+    "plasma_end_minus_tip80_y0_median_ms": 4.999974999999962,
+    "plasma_end_minus_tip80_y1_p90_ms": 58.929785999999936,
+    "plasma_end_minus_tip80_y0_p10_ms": 2.600000000000019
+  },
+  "disruptionpy_reference_shots": [
+    {
+      "shot_id": 30113,
+      "disruptionpy_expected": 1,
+      "cat_y_true": 1,
+      "equi_max_li3_time": 0.02,
+      "in_tight_5770": true,
+      "match": true
+    },
+    {
+      "shot_id": 30014,
+      "disruptionpy_expected": 1,
+      "cat_y_true": 1,
+      "equi_max_li3_time": 0.024999999,
+      "in_tight_5770": true,
+      "match": true
+    },
+    {
+      "shot_id": 30421,
+      "disruptionpy_expected": 1,
+      "cat_y_true": 1,
+      "equi_max_li3_time": 0.03,
+      "in_tight_5770": true,
+      "match": true
+    },
+    {
+      "shot_id": 29659,
+      "disruptionpy_expected": 0,
+      "cat_y_true": 0,
+      "equi_max_li3_time": 0.565,
+      "in_tight_5770": true,
+      "match": true
+    },
+    {
+      "shot_id": 28864,
+      "disruptionpy_expected": 0,
+      "cat_y_true": 0,
+      "equi_max_li3_time": 0.44,
+      "in_tight_5770": true,
+      "match": true
+    },
+    {
+      "shot_id": 29666,
+      "disruptionpy_expected": 0,
+      "in_catalog": false
+    }
+  ],
+  "campaign_distribution": {
+    "0": {
+      "M5": 488,
+      "M6": 857,
+      "M7": 904,
+      "M8": 455,
+      "M9": 148,
+      "Unknown": 40
+    },
+    "1": {
+      "M5": 496,
+      "M6": 309,
+      "M7": 895,
+      "M8": 301,
+      "M9": 661,
+      "Unknown": 177
+    }
+  },
+  "chronological_split_preview": {
+    "train": {
+      "n_shots": 4039,
+      "shot_min": 11771,
+      "shot_max": 25095,
+      "disrupt_rate": 0.4335,
+      "campaigns": [
+        "M5",
+        "M6",
+        "M7",
+        "Unknown"
+      ]
+    },
+    "val": {
+      "n_shots": 866,
+      "shot_min": 25096,
+      "shot_max": 28167,
+      "disrupt_rate": 0.4885,
+      "campaigns": [
+        "M8",
+        "Unknown"
+      ]
+    },
+    "test": {
+      "n_shots": 865,
+      "shot_min": 28181,
+      "shot_max": 30470,
+      "disrupt_rate": 0.7838,
+      "campaigns": [
+        "M8",
+        "M9"
+      ]
+    }
+  },
+  "raw_nc_disruption_label_columns": [],
+  "missing_li3_39_shots": {
+    "count": 39,
+    "shot_y_1": 13,
+    "shot_y_0": 26,
+    "sample_shots": [
+      13186,
+      13263,
+      13469,
+      13470,
+      13473,
+      13475,
+      13493,
+      13494,
+      13495,
+      13499
+    ],
+    "note": "39 shots in the tight 5,770 set are absent from catalog_meta_6124_g1.csv and have NaN equi_max_li3_time in labels_6124_tight.csv; their y_true came from the initial balanced_6124 shotlist."
+  },
+  "verdict": "No official per-shot disruption flag column exists in the downloaded FAIR-MAST raw .nc/CSV files or catalog_meta_6124_g1.csv. Across the 5,731 tight shots with finite equi_max_li3_time, shot_y agrees 100.0% (TP=2839, TN=2892, FP=0, FN=0) with the proxy rule equi_max_li3_time < 0.15 with the uncertain band [0.12, 0.18) excluded (max y=1 is 0.115 s, min y=0 is 0.185 s); 39 shots lack equi_max_li3_time in catalog_meta_6124_g1 (13 y=1, 26 y=0). All 5/5 DisruptionPy reference shots in the tight set (and 6/6 in the full catalog) match 100%. t_disrupt matches disrupt_times_tight.csv with 0.0 s max error (2,573 from t_ip_80, 279 from plasma_end_time)."
+}
